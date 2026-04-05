@@ -32,7 +32,7 @@ Os desafios do Frontend Mentor simulam projetos reais, ajudando no desenvolvimen
 |----------|----------|---------------|
 | 📄 Blog Preview Card |https://github.com/leiasantos/blog-preview-card |https://blog-preview-card-three-kappa.vercel.app/ |
 | 🧩 3 Column Preview Card |https://github.com/leiasantos/card-component | https://card-component-nu.vercel.app/|
-| 💰 Single Price Grid |https://price-grid-component-topaz.vercel.app// | https://github.com/leiasantos/price-grid-component|
+| 💰 Single Price Grid |https://github.com/leiasantos/price-grid-component | https://price-grid-component-topaz.vercel.app//|
 
 ---
 
@@ -77,6 +77,6 @@ Você também pode praticar desafios acessando:
 
 ---
 
-## 💙 Autora
+## 💙 Autora Léia
 
 Desenvolvido com dedicação para evolução no front-end 🚀  
