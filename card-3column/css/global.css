@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+:root{
+   /* Background colors */
+  --bg-body: hsl(0, 0%, 95%);
+
+  /* Background colors */
+  --bg-card-sedan: hsl(31, 77%, 52%);
+  --bg-card-suv: hsl(184, 100%, 22%);
+  --bg-card-luxury: hsl(179, 100%, 13%);
+
+  --bg-btn:hsl(0, 0%, 95%);
+
+  /* Text*/
+  --text-base: hsla(0, 0%, 100%, 0.75);
+  --text-accent: hsl(0, 0%, 95%);
+
+  /* Fonts */
+  --font-lexend:"Lexend Deca", sans-serif;
+  --font-big:"Big Shoulders", sans-serif;
+}
+
+
+html{
+  font-size: 62.5%;
+}
+
+html,
+body {
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body{
+  font-family: var(--font-lexend);
+  font-size: 1.5rem;
+  background: var(--bg-body);
+  color: var(--text-base);
+
+
+  display: flex;
+  justify-content: center;
+    
+
+  min-height: 100vh;
+  padding: 4rem;
+
+}
+
+.car-card h2{
+  font-family: var(--font-big);
+  font-size: 2.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  
+  margin: 3.5rem 0;  
+}
+
+
+.btn{
+  display: inline-block;
+  background-color: var(--bg-btn);
+  padding: 1.2rem 3rem;
+  border-radius: 2.5rem;
+  text-decoration: none;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  border: transparent;
+}
+
+.car-card--sedan{
+  background: var(--bg-card-sedan);
+  --card-color: var(--bg-card-sedan);
+}
+
+.car-card--suv{
+  background: var(--bg-card-suv);
+  --card-color: var(--bg-card-suv);
+}
+
+.car-card--luxury{
+  background: var(--bg-card-luxury);
+  --card-color: var(--bg-card-luxury);
+}
+
+
+.btn{
+  background: var(--bg-btn);
+  color: var(--card-color);
+}
+
+.btn:hover{
+  background: transparent;
+  color: var(--text-accent);
+  border: 0.1rem solid var(--text-accent);
+}

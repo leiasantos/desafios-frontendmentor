@@ -1,0 +1,225 @@
+main{
+  width:100%;
+  padding:4rem;
+
+  display:flex;
+  justify-content:center;
+}
+
+.card{
+
+  width:100%;
+  max-width:32rem;
+
+  margin:0 auto;
+
+  border-radius:1.2rem;
+  overflow:hidden;
+
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+.card-intro h1{
+  font-size:2rem;
+  font-weight:700;
+  margin-bottom:1.8rem;
+
+  color:var(--bg-card-two);
+}
+
+.card-intro h2{
+  font-size:1.6rem;
+  font-weight:700;
+
+  color:var(--text-accent);
+  margin-bottom:1.4rem;
+}
+
+.card-intro p{
+  font-size:1.4rem;
+  line-height:1.6;
+}
+
+
+.card-details-wrapper{
+  display:flex;
+  flex-direction:column;
+}
+
+.card-subscription{
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+}
+
+
+
+.card-subscription h3{
+  font-size:1.8rem;
+}
+
+.price-container{
+  display:flex;
+  align-items:center;
+  gap:1.2rem;
+
+  margin-bottom:.5rem;
+}
+
+.price{
+  font-size:3.2rem;
+  font-weight:700;
+}
+
+.frequency{
+  font-size:1.6rem;
+  opacity:.5;
+}
+
+.card-subscription p{
+  font-size:1.6rem;
+  opacity:.6;
+
+  margin-bottom:1.6rem;
+}
+
+
+
+.card-why-us h3{
+  font-size:1.8rem;
+}
+
+.card-why-us ul{
+  display:flex;
+  flex-direction:column;
+  gap:.4rem;
+}
+
+.card-why-us ul li{
+  font-size:1.4rem;
+  opacity:.7;
+}
+
+
+
+@media (min-width:650px){
+
+  .card{
+    max-width:64rem;
+  }
+
+  .card-details-wrapper{
+    flex-direction:row;
+  }
+
+  .card-subscription,
+  .card-why-us{
+    flex:1;
+    padding:4rem;
+  }
+
+  .card-intro{
+    padding:4rem;
+  }
+
+}
+
+
+
+@media (min-width:768px){
+
+  .card-intro h1{
+    font-size:2.4rem;
+  }
+
+  .card-intro h2{
+    font-size:1.8rem;
+  }
+
+  .card-intro p{
+    font-size:1.6rem;
+  }
+
+  .card-subscription h3{
+    font-size:2.2rem;
+  }
+
+  .price{
+    font-size:3.4rem;
+  }
+
+  .card-subscription p{
+    font-size:1.8rem;
+  }
+
+  button{
+    width:50%;
+  }
+
+  .card-why-us h3{
+    font-size:2.2rem;
+  }
+
+  .card-why-us ul li{
+    font-size:1.6rem;
+  }
+
+}
+
+
+
+@media (min-width:1440px){
+
+  .card{
+
+    max-width:102.4rem;
+
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card-intro{
+    grid-column: 1 / span 2;
+    padding:4rem;
+  }
+
+  .card-subscription{
+    grid-column:1;
+  }
+
+  .card-why-us{
+    grid-column:2;
+    padding: 4rem;
+  }
+ 
+  .card-details-wrapper { 
+  display: contents; 
+}
+
+
+  .card-intro h1{
+    font-size:3rem;
+  }
+
+  .card-intro h2{
+    font-size:2rem;
+  }
+
+  .card-intro p{
+    font-size:2rem;
+  }
+
+  .card-subscription h3{
+    font-size:2.4rem;
+  }
+
+  .frequency{
+    opacity:.4;
+  }
+
+  .card-why-us h3{
+    font-size:2.6rem;
+  }
+
+}

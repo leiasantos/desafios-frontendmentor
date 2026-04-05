@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root{
+   /* Background colors */
+  --bg-body: hsl(206, 47%, 93%);
+  --bg-card-one: hsl(0, 0%, 100%);
+  --bg-card-two:hsl(179, 62%, 43%);
+  --bg-card-three:hsl(179, 47%, 52%);
+  --bg-button:hsl(71, 73%, 54%);
+  --text-button:hsl(0, 0%, 100%);
+
+  /* Text colors */
+  --text-base: hsl(218, 22%, 67%);
+  --text-accent: hsl(71, 73%, 54%);
+  --text-white:hsl(0, 0%, 100%);
+}
+
+
+html{
+  font-size: 62.5%;
+}
+
+html,
+body{
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body{
+  font-family:"Karla",sans-serif;
+  font-size:1.6rem;
+
+  background:var(--bg-body);
+  color:var(--text-base);
+
+  min-height:100vh;
+
+  display: grid;
+  place-items: center; 
+}
+
+
+button{
+  width: 100%;       
+  padding: 1.6rem; 
+  
+  border: none;            
+  border-radius: 0.5rem;  
+
+  background-color: var(--bg-button); 
+  color: var(--text-button);
+
+  font-size: 1.4rem;          
+  font-weight: 700;   
+
+  cursor: pointer;   
+       
+  transition: background 0.3s;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+button:hover { 
+  opacity: 0.8; 
+}
+
+.card-intro{
+  background-color: var(--bg-card-one);
+}
+
+.card-subscription{
+  background-color: var(--bg-card-two);
+  color: var(--text-white);
+}
+
+.card-why-us{
+  background-color: var(--bg-card-three);
+  color: hsl(204, 43%, 93%);
+}
+
+.card-intro,
+.card-subscription,
+.card-why-us{
+  padding: 2.4rem;
+}

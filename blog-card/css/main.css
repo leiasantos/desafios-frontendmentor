@@ -1,0 +1,86 @@
+.card {
+  background-color: var(--bg-card);
+  max-width: 38.4rem;
+
+  padding: 2rem;
+  border-radius: 2rem;
+  border: 0.1rem solid var(--text-title);
+  box-shadow: 0.8rem 0.8rem 0 var(--text-title);
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  overflow: hidden;
+}
+
+
+.card__image img {
+  width: 100%;
+  display: block;
+  border-radius: 1rem;
+}
+
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.card__tag {
+ display: inline-block;
+
+  width: 10rem;
+  padding: 0.6rem 1.2rem;
+
+  background-color: var(--bg-body);
+  color: var(--text-title);
+
+  font-size: 1.4rem;
+  font-weight: 700;
+
+  border-radius: 0.4rem;
+  text-align: center;
+}
+
+.card__date {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.card__title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--text-title);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.card__title:hover {
+  color: var(--bg-body);
+}
+
+.card__description {
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+
+.card__author {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.card__avatar {
+  width: 3.2rem;
+  height: 3.2rem;
+}
+
+.card__name {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--text-title);
+}
